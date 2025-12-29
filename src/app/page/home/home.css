@@ -1,0 +1,398 @@
+/* Carousel Container Styling */
+#carouselExampleCaptions {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Image Scaling and Proportions */
+.carousel-inner img {
+    width: 100%;
+    height: 600px; /* Increased height for a more heroic look */
+    object-fit: cover; /* Crucial: Ensures images fill the area without stretching */
+    filter: brightness(70%); /* Darkens image slightly to make white text pop */
+}
+
+/* Custom Carousel Caption Styling */
+.custom-caption {
+    background: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 20px !important;
+    bottom: 5% !important;
+    left: 0 !important;
+    right: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    backdrop-filter: none !important;
+    text-align: left !important;
+}
+
+.caption-content {
+    text-align: left !important;
+    padding-left: 50px;
+}
+
+.caption-title {
+    font-size: 2.5rem !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+    margin-bottom: 15px !important;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    letter-spacing: 1px;
+}
+
+.caption-text {
+    font-size: 1.2rem !important;
+    color: #f8f9fa !important;
+    line-height: 1.6 !important;
+    margin-bottom: 0 !important;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    max-width: 600px;
+}
+
+/* Caption Styling */
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.4); /* Subtle dark background for text readability */
+    padding: 20px;
+    border-radius: 10px;
+    bottom: 20%; /* Moves text slightly higher up from the bottom */
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.carousel-caption h5 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #4CAF50; /* NeST Green for highlights */
+    margin-bottom: 15px;
+}
+
+.carousel-caption p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #f8f9fa;
+}
+
+/* Customizing Carousel Indicators (The dots) */
+.carousel-indicators [button] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%; /* Makes indicators circular */
+    background-color: #ffffff;
+    opacity: 0.5;
+    margin: 0 5px;
+}
+
+.carousel-indicators .active {
+    background-color: #4CAF50; /* Active dot turns green */
+    opacity: 1;
+}
+
+/* Customizing Control Buttons (Arrows) */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 3rem;
+    height: 3rem;
+    background-color: rgba(76, 175, 80, 0.7); /* Green arrow background */
+    border-radius: 50%;
+    background-size: 50%;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .carousel-inner img {
+        height: 400px; /* Smaller height for mobile devices */
+    }
+
+    .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Stats Section Container */
+.stats-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Individual Stat Item */
+.stat-item {
+    flex: 1;
+    min-width: 200px;
+    margin: 20px 0;
+}
+
+/* The Big Number Styling */
+.stat-number {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #00264d;
+    margin-bottom: 10px;
+    font-family: 'Georgia', serif;
+}
+
+/* The Label Styling */
+.stat-label {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: 'Helvetica', sans-serif;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .stat-number {
+        font-size: 2.2rem; /* Slightly smaller numbers on mobile */
+    }
+    
+    .stat-label {
+        font-size: 0.8rem;
+    }
+}
+
+/* Container for the banner */
+.career-banner {
+    position: relative;
+    width: 100%;
+    height: 450px; /* Controlled height */
+    overflow: hidden;
+}
+
+/* Background Image Styling */
+.career-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Prevents image stretching */
+    display: block;
+}
+
+/* Dark Overlay to make text readable */
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 38, 77, 0.6); /* Navy tint to match branding */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Content Wrapper */
+.banner-content {
+    max-width: 800px;
+    padding: 20px;
+}
+
+.banner-heading {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.banner-subtext {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: #f0f0f0;
+}
+
+.banner-tagline {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #4CAF50; /* NeST Green */
+    margin-bottom: 30px;
+}
+
+/* Explore Button Styling */
+.btn-explore-now {
+    background-color: #4CAF50 !important;
+    border: none !important;
+    color: white !important;
+    padding: 12px 35px !important;
+    font-weight: 700;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-explore-now:hover {
+    background-color: #45a049 !important;
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .career-banner {
+        height: 400px;
+    }
+    .banner-heading {
+        font-size: 1.8rem;
+    }
+    .banner-subtext {
+        font-size: 1rem;
+    }
+}
+
+/* Section Container */
+.industries-slider-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+    overflow: hidden; /* Hides the items as they move off-screen */
+}
+
+/* Header Styling */
+.industry-header {
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+}
+
+.industry-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #00264d; /* Navy blue to match NeST branding */
+    margin-bottom: 5px;
+}
+
+.title-underline {
+    width: 60px;
+    height: 4px;
+    background-color: #4CAF50; /* Signature NeST Green */
+}
+
+/* The Marquee Wrapper */
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+}
+
+/* The Animated Content Track */
+.marquee-content {
+    display: flex;
+    width: max-content; /* Keeps all items in one long row */
+    animation: scroll-marquee 25s linear infinite; /* Infinite loop */
+}
+
+/* Individual Industry Item */
+.industry-item {
+    width: 400px;
+    height: 250px;
+    margin: 0 20px;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.industry-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Text Overlay on Images */
+.industry-item span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 31, 63, 0.8); /* Dark navy transparent overlay */
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+/* Animation Logic */
+@keyframes scroll-marquee {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        /* Moves exactly 50% because the HTML list is duplicated */
+        transform: translateX(-50%);
+    }
+}
+
+/* Interaction Effects */
+.marquee-container:hover .marquee-content {
+    animation-play-state: paused; /* Pauses slider on mouse hover */
+}
+
+.industry-item:hover img {
+    transform: scale(1.1); /* Zoom effect on hover */
+}
+
+.industry-item:hover span {
+    background: #4CAF50; /* Green highlight on hover */
+}
+
+/* Services Showcase Section */
+.services-showcase {
+    padding: 80px 5%;
+    background-color: #f8f9fa;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #00264d;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
